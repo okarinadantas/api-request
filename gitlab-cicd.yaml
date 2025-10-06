@@ -1,0 +1,11 @@
+stages:
+  develop
+
+
+variables:
+  kube-namespace:
+  release-name:
+  charth_path:
+
+before_script:
+  
